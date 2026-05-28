@@ -257,7 +257,7 @@ Bearer <tu_token>
 ---
 
 ## 👨‍💻 Autor
-
+Marcos Martínez
 Proyecto realizado para la asignatura de **Programación de Servicios y Procesos (PSP)**  
 Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**  
 Centro San Valero — SEAS, Centro de Formación Abierta — Zaragoza
